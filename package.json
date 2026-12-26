@@ -1,0 +1,52 @@
+{
+  "name": "dsh-companion-mood",
+  "version": "1.0.0",
+  "description": "DeepSeek Harness 心情状态插件：由对话事件与激素状态共同推出心情，带惯性与滞后，写进注意力、措辞松紧与回应节奏，不贴情绪标签。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./mood": "./lib/mood.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "install-mood.cmd",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/guyuefangyuan6767/dsh-companion-mood.git"
+  },
+  "homepage": "https://github.com/guyuefangyuan6767/dsh-companion-mood#readme",
+  "bugs": {
+    "url": "https://github.com/guyuefangyuan6767/dsh-companion-mood/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "desktop",
+    "companion",
+    "mood",
+    "emotion",
+    "companion",
+    "hormone",
+    "affection"
+  ]
+}
