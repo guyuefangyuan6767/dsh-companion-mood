@@ -1,0 +1,13 @@
+# dsh-companion-mood · DeepSeek Harness PC 桌面端 bundle patch
+# 注入心情状态服务，段名 dsh-mood:*，与 anchor / heart / purge 链式共存。
+
+- insert:
+    - id: dsh-companion-mood
+      name: 'dsh-companion-mood'
+      inject: ['systemPrompt']
+      config:
+        enabled: true
+        operator: YG
+        profile: desktop
+        reset: false
+        verbose: true
